@@ -1,0 +1,21 @@
+{
+  "name": "asmr-wax-crack",
+  "private": true,
+  "packageManager": "pnpm@10.30.3",
+  "engines": {
+    "node": ">=22"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp"
+    ]
+  },
+  "scripts": {
+    "dev": "pnpm --filter @asmr-wax-crack/web dev",
+    "build": "pnpm --filter @asmr-wax-crack/web build",
+    "preview": "pnpm --filter @asmr-wax-crack/web preview",
+    "typecheck": "pnpm --filter @asmr-wax-crack/web exec tsc -b",
+    "test": "pnpm --filter @asmr-wax-crack/web test"
+  }
+}
