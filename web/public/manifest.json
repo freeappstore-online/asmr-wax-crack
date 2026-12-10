@@ -1,10 +1,10 @@
 {
   "name": "ASMR Wax Crack",
-  "short_name": "ASMR Wax Crack",
+  "short_name": "Wax Crack",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#2563eb",
+  "background_color": "#faf5ff",
+  "theme_color": "#7c3aed",
   "orientation": "any",
   "id": "/",
   "scope": "/",

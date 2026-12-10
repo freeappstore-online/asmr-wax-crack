@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="64" fill="#2563eb"/><path d="M160 160h192v48H208v48h120v48H208v48h-48z" fill="white"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="50" fill="#7c3aed"/>
+  <!-- Slime blob -->
+  <ellipse cx="50" cy="65" rx="30" ry="18" fill="#4ade80"/>
+  <ellipse cx="42" cy="58" rx="8" ry="4" fill="#86efac" opacity="0.7"/>
+  <!-- Wax layer -->
+  <ellipse cx="50" cy="55" rx="28" ry="14" fill="#fef08a" opacity="0.92"/>
+  <ellipse cx="43" cy="50" rx="9" ry="4" fill="#ffffff" opacity="0.4"/>
+  <!-- Crack lines -->
+  <path d="M35 52 L50 48 L65 54" stroke="#b45309" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M50 48 L53 42" stroke="#b45309" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M50 48 L46 43" stroke="#b45309" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  <!-- Candle flame -->
+  <ellipse cx="50" cy="22" rx="5" ry="8" fill="#fbbf24" opacity="0.9"/>
+  <ellipse cx="50" cy="25" rx="3" ry="5" fill="#fff7ed"/>
+  <!-- Candle body -->
+  <rect x="44" y="28" width="12" height="10" rx="2" fill="#fef9c3"/>
+  <rect x="45" y="27" width="10" height="2" rx="1" fill="#fef08a"/>
+</svg>
